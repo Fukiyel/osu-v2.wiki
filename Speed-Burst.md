@@ -1,1 +1,0 @@
-Bursts is a subcategory of the Speed difficulty
