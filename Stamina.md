@@ -1,1 +1,1 @@
-aeijdsgh
+Relative Stamina : 15-\sqrt{2.2p} if p <= 500 or else 15-\frac{\left(x-500\right)^2}{10^5}-\sqrt{2.2p} Weighted Stamina : 5\cdot value^{.75}
